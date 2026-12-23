@@ -1,0 +1,30 @@
+.promotionproduct {
+    color:#556B2F;
+    font-weight: bold;
+margin-top: 0px;    
+    
+}
+.Calculated-Price {
+    margin-top:5px ;
+    border-top:1px solid ;
+    font-size: larger;
+   color:blue; 
+     font-family: Arial, sans-serif;
+     padding: 5px;
+}
+.FormPromotion {
+
+
+    padding: 5px;
+    border-radius: 5px;
+    border: solid 1px;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+.addpromotion {
+    margin-top: 5px;
+    border-radius: 5px;
+    border:1px solid;
+    padding:5px;
+    margin-bottom: 5px;
+}

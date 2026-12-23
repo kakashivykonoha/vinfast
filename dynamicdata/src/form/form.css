@@ -1,0 +1,33 @@
+.quote-form {
+    margin: 10px;
+    border-radius: 5px;
+    padding: 2%;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 500;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  background-color: rgb(241, 223, 183);
+}
+
+.quote-form input,
+.quote-form button {
+
+  min-width: 0;
+  flex: 2;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .quote-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .quote-form input,
+  .quote-form button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

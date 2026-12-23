@@ -1,0 +1,17 @@
+.RegisterCar {
+    color:red;
+    border-radius: 10px;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+
+  top:50%;right:50%;bottom:15%;
+  
+  background-color: aliceblue;
+  
+  border: 2px outset burlywood;
+margin-left: auto;
+padding-left:5px;
+padding: 5px;
+margin:5px;
+}

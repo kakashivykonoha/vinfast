@@ -1,0 +1,15 @@
+.info-carsSelect {
+    display: grid;
+    padding: 5px;
+    grid-template-columns: 30% 70%;
+    margin-right:2%;
+    border: 1px dashed cornflowerblue;
+    border-radius: 5px; 
+    
+}
+@media (max-width: 600px) {
+    .info-carsSelect {
+    display: flex;
+    flex-direction: column;
+    }
+    }

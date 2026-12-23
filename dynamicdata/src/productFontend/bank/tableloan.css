@@ -1,0 +1,67 @@
+.tableloanbank {
+    border-radius: 10%;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+
+    width: 95%;
+    max-width: 80%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 10px;
+}
+.tableloan {
+    justify-content: center;
+margin-top: 10%;
+    display: flex;
+flex-direction: row;
+gap:20px
+
+}
+.tableloan ul {
+     list-style: none;
+     color:#494a4b
+
+    }
+.tableloan ul li {
+     border-bottom: 1px solid #d1bda3 ;
+     font-weight: 500;
+    }
+    .tableloan h6 {
+        color:#778999
+    }
+@media (max-width: 600px) {
+    .tableloanbank {
+        margin-right: 5%;
+        background-color: #f0f8ff;
+        overflow-y: visible;
+        padding: 0px;
+        margin-left: 2%;
+        margin-bottom: 10%;
+
+    }
+.tableloan {
+    margin-right: 5%;
+    gap:0px;
+    justify-content: space-around;
+    column-gap: 2px;
+    margin-bottom: 10%;
+
+}
+.serialnumber {
+    display: none;
+}
+.headerloan {
+    margin-left: 35%;
+    
+    max-width: 30%;
+    height: 100px;
+    
+}
+.infocarloan {
+    margin-left: 30%;
+    
+
+}
+}

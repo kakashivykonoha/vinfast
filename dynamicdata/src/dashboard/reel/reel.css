@@ -1,0 +1,11 @@
+.dashboardpost{
+    margin-top:5%;
+    padding: 5%;
+    border: 1px solid;
+}
+.storyuploaded {
+    display: flex;
+    margin: 5%;
+    gap:20px;
+    text-align: justify;
+}

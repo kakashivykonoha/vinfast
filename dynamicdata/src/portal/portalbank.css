@@ -1,0 +1,14 @@
+.portalparentbank {
+    z-index: 3;
+}
+.portalmainbank {
+    z-index: 4;
+}
+@media (max-width: 768px) {
+  .portalmainbank {
+    
+max-width: 90%;
+ margin: 0 auto; 
+  
+padding-right: 2%;
+}}

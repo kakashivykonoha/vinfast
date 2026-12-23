@@ -1,0 +1,27 @@
+ .addpromotion {
+    display: flex;
+    gap:15px
+    
+    }
+    .addpromotion button {
+    border-radius: 10px;    
+    
+}
+ .promotionproduct {
+gap:10px;
+    display: flex;
+    flex-direction: column;
+
+} 
+.promotionproduct div input {
+    margin-right: 10px;
+    margin-right: 10 px;
+    padding: 5px
+}
+.promotionproduct div {
+    gap:10px;
+    margin:5 px;
+
+}
+
+ 

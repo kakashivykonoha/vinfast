@@ -1,0 +1,140 @@
+.Post {
+    height: auto;
+    margin-left: 10%;
+    margin-right: 5%;
+    border-radius: 10px;
+    border: solid 1px #fa8072;
+    padding:10px;
+    margin:10px;
+    
+}
+.uploadPost{
+    display: flex;
+
+}
+.avatarnew {
+    padding: 20px;
+    margin-left: 40%;
+    border: 1px solid rgb(241, 199, 199);
+    border-radius: 5px;
+}
+.session1 {
+border: 1px solid beige;
+flex:7
+}
+.session2 {
+text-align: center;
+flex:3
+
+}
+.EditContainer {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    height: 200px;
+    overflow: scroll;
+}
+.EditContainer .ql-editor {
+  height: 100px;
+  overflow-y: auto;
+}
+.edit {
+    height: 80%;
+}
+.uploadImgpost {
+  
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.descriptionImg {
+    margin-right: 2px;
+   width: 100%;
+    height: 50px;
+}
+.Categoryoption {
+    background-color: whitesmoke;
+    display: inline-flex;
+    border: 1px solid gray;
+    padding: 2px;
+    gap:5px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin: 5px;}
+.addImg {
+    border-radius: 6px;
+    display: flex;
+    justify-content: end;
+    margin-top: 5px;
+    margin-bottom: 10px;
+
+}
+.Category button {
+    margin-top: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    background-color: #fa8072;
+}
+
+.desc-posts-mng .ql-editor {
+  font-size: large
+
+}
+.posts h5 {
+  color:#bc8f8f ;
+  margin-left:70%;
+}
+
+.post-uploaded {
+
+background-color: #f8ffeb; /* Màu giấy ố vàng nhẹ */
+  color: #3b3a36;            /* Màu mực in cũ, không đen tuyền */
+ 
+display: flex;
+flex-direction: column;
+width: 80%;
+border: 1px solid #fa8072;
+border-radius: 10px;
+
+  margin: 10px;
+}
+.List-postuploaded {
+    border: 2px solid red;
+}
+.headerforCategory {
+    border: 2px solid red;
+  
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+    font-size: 17px;
+    color:red;
+    text-transform: uppercase;
+    justify-content: start;
+gap:10px;
+   
+}
+.headerforCategory div {
+    margin-right: 10px;
+    margin-bottom: 5px;
+    display: inline-flex;
+      border-radius: 5px;
+    border: 1px solid burlywood;
+     padding:5px
+}
+.CategorySelected {
+    background-color: rgb(66, 84, 248);
+    color: white;
+
+}
+.ReadPost {
+border-radius: 20px;
+background-color: rgb(245, 245, 233);
+width: 80%;
+padding: 5px;
+min-height: 300px;
+margin-left: 5%;
+border: 1px solid burlywood;
+margin-bottom: 10px;
+}
+.EditPost input {
+    margin: 10x;
+}

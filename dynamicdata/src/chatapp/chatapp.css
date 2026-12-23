@@ -1,0 +1,121 @@
+.chatappcontainer {
+    position: fixed;
+    bottom: 0%;
+    right: 0%;
+    z-index: 5;
+    border-radius: 5px;
+    background-color: #eae3f1ab;
+    padding: 10px;
+}
+.containerchat {
+    display: flex;
+}
+.containerchat textarea {
+flex: 4;
+width: 280px;
+} 
+.containerchat button {
+    flex: 1;
+color: #5f0df8;
+} 
+.messengerofsender {
+    color:rgb(11, 11, 12);
+    padding: 5PX;
+    border-radius: 5px;
+    margin: 5px;
+    max-width: 80%;
+ width: fit-content;
+    font-size: 14px;
+    background-color: rgb(199, 223, 245);
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+
+}
+.adminOnline {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: red;
+position: absolute;
+top:2%;
+right:2%
+}
+.adminOffline {
+      width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(97, 5, 5, 0.801);
+position: absolute;
+top:2%;
+right:2%
+}
+.messengerofadmin {
+    width: fit-content;
+    max-width: 80%;
+    padding: 5px;
+    margin: 10px 10px 10px auto;
+
+    border-radius: 5px;
+    background-color: rgb(162, 93, 253);
+    color: rgb(247, 239, 239);
+
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+.chatappcontainerclose {
+    background-color: #cadafc00;
+    position: fixed;
+    bottom: 0%;
+    right: 0%;
+    z-index: 100;
+}
+.formchatapp button {
+    border:none;
+    font-size: 16px;
+    font-weight: bold;
+background: none;
+font-family: 'Arial', sans-serif;
+}
+.chatappcontainer ul {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    list-style-type: none;
+}
+.chatappcontainer ul>li small {
+    margin:5px;
+    font-size: x-small;
+    color: rgb(116, 189, 164);
+}
+
+ .closechat {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: 22px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    color:rgb(245, 245, 248);
+    background-color: rgb(250, 32, 79);
+    border: 2px solid whitesmoke;
+}
+.openchat {
+    cursor: pointer;
+    background-color:#025da8 ;
+    border-radius: 5px;
+    color: aliceblue;
+    width: 100%;
+    font-weight: bold;
+    font-family: inherit;
+    padding: 10px;
+    height: 100%;
+}
+@media (max-width: 650px) {
+.chatappcontainer {
+    position: fixed;
+    bottom: 0%;
+    right:8%
+}}

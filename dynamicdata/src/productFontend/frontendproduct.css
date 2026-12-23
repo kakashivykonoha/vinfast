@@ -1,0 +1,147 @@
+.table1product {
+  width: 70%;
+  padding: 5px;
+  margin-top: 5px;
+  margin-left: 10%;
+  margin-right: 2%;
+   border: 2px dashed black;
+   border-radius: 10px;
+}
+
+.children {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  padding: 12px 20px;
+
+  border-bottom: 1px solid #ddd;
+}
+
+.Titlechildren {
+  grid-column: 1;
+  margin: 0;
+
+  font-size: 20px;
+  font-weight: 600;
+  color: #555454;
+}
+
+.info_children {
+  grid-column: 2;
+  margin: 0;
+
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* từng grandchild */
+.grandchild {
+  grid-column: 2;
+
+  display: grid;
+  grid-template-columns: auto auto;
+
+  padding: 4px;
+
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.titlegrandchild {
+  margin: 0;
+
+  font-size: 18px;
+  font-weight: 500;
+  color: #666;
+}
+
+.info_grandchild {
+  margin: 0;
+
+  font-size:  16px;
+  font-weight: 500;
+  color: #222;
+}
+
+
+.btn-specs-1 {
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: small;
+  margin-left: 10%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  padding: 0 20px;
+font: 600;
+
+  background: #dce2f167;
+  color: #7a6b6b;
+
+
+  font-size: 20px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+.btn-specs-1:hover {
+  transform: translateY(2px);
+  background-color:#aec1f567;
+   color: #968b8b;
+}
+
+
+
+.section-btn-specs-1 {
+    display: flex;
+  background-color: #F0F8FF;
+  width: 100%;
+
+}
+.section-btn-specs-1 div {
+  margin-top: 10px;
+  color:brown;  
+  font-weight: 600;
+  font-size: larger;
+  margin-left: auto;
+  margin-right:20% ;
+}
+.container-infoproduct  {
+  display: flex;
+}
+.container-infoproduct-img {
+  flex:6
+}
+.container-infoproduct-price {
+  height: auto;
+  border: solid 1px;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  color:#d55d5d;
+  flex:4;
+  
+}
+
+@media (max-width: 700px) {
+  .table1product {
+    width: auto;
+  }
+  .container-infoproduct{
+width: 98%;
+
+text-align: center;
+display: flex;
+flex-direction: column;
+  }
+.info_children{
+  
+  padding-left: 3%;
+  border-left: 1px solid coral ;
+  
+}
+.titlegrandchild {
+   padding-left: 5%;
+  border-left: 1px solid coral ;
+}}

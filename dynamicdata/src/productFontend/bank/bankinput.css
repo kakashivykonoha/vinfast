@@ -1,0 +1,45 @@
+.formBank {
+
+    color:blueviolet;
+    display: flex;
+    height: 80vh;
+}
+.container-interes {
+padding: 5px; 
+background-color: #37faed;
+ font-weight: 500;
+ border-radius: 5px;
+}
+.ChoosePercent {
+    font-weight: 500;
+    display: flex;
+    gap:10px
+}
+.ChoosePercent>input {
+ margin: 5px;
+}
+.container-interes button {
+flex-direction: row;
+text-align: center;
+font-weight: 800;
+font-size: 800;
+display: inline-flex;
+align-items: center;
+border-radius: 10%;
+height: 30px;
+width: 30px;
+margin: 5px;
+line-height: 1;
+}
+.container-interes button svg {
+    font-weight: 600;
+    font-size: medium;
+    flex-shrink: 0;
+}
+@media (max-width: 600px) {
+    .ChoosePercent {
+display: flex-inline;
+
+
+    }
+}

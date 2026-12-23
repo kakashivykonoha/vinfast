@@ -1,0 +1,87 @@
+.car-items {
+  background-color:#ffef00;
+  border-radius: 5px;
+  margin-top:5px;
+  border:solid 1px;
+  display: flex;
+  justify-content: space-between;
+  
+  button {
+  width: 50px;
+  height: 20px;
+}
+}
+
+.car-items-edit {
+   background-color:#ffef00;
+  border-radius: 5px;
+   margin-top:5px;
+  border:solid 1px;
+  display: flex;
+  button {
+  margin-top: 24px;
+    min-width: 65px;
+  width: auto;
+  height:30px;
+ 
+  }
+}
+.car-items-edit input {
+  width: 90%;
+  height: 30px;
+}
+
+/* phần list vàng trong bảng Link */
+.carlistTitle {
+display: flex;
+flex-direction: row;
+
+ text-decoration: none;
+p {justify-content: space-between;
+width: 70%;
+padding: 10px;} 
+
+}
+.car-items input {
+  margin-top: 5px;
+  width: 70px;
+  height: 20px;
+  padding: 4px 8px;}
+
+.car-items:hover {
+  background-color: lightgoldenrodyellow;
+  margin: 2px;
+
+}
+
+.car-actions button {
+  width: 30px;;
+  height: 30px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: solid 1px;
+  border-radius: 6px;
+  background: #f1f1f1;
+  cursor: pointer;
+
+  font-size: 18px;
+}
+.car-actions button:hover {
+  background: #ddd;
+}
+.carslist {
+  width: 50%;
+}
+.newPost {
+  
+  display: flex;
+  justify-content: end;
+}
+.newPost button {
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  background-color: red;
+}

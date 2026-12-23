@@ -1,0 +1,165 @@
+
+.tablenamecars {
+  width: 100%;
+background-color: rgb(76, 245, 222);
+position: sticky;
+top:0
+
+}
+
+.version{
+  font-family: "Arial",sans-serif;
+font-weight: bold;
+
+font-style: italic;
+  display: flex;
+flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  text-align: right;
+justify-content: end;  
+}
+
+.specification-frontend {
+
+  width: 100%;
+}
+.title-product {
+width: 100%;
+
+
+padding: 0;
+
+}
+.title-product h4 {
+background-color: #98fb98;
+border-radius: 10px;
+  border: white solid; 
+width: 100%;
+margin:0;
+padding:10px;
+}
+/* thông số kỹ thuật */
+ .childrenname {
+display: flex;
+
+ background-color: white;
+ 
+}
+.childrenname h5 {
+
+  width: 100%;
+padding-bottom: 5px;
+border-bottom: 1px solid gray;
+margin: 5px;
+
+}
+.desc_children {
+  border-left: 1px solid gray;
+  text-align: center;
+}
+.infograndchild {
+display: inline;
+
+border-bottom: 1px solid #ddd;
+
+
+}
+.desc_grandchild{
+  border-bottom: 1px solid #ddd;
+  display: inline;
+ 
+  font-size: 15px;
+text-align: left;
+}
+.info_grandchild{
+  
+  display: inline;
+text-align: right;
+font-size: 13px
+}
+/* .infograndchild > div {
+
+  border-bottom: 1px solid #ddd;
+} */
+.infochildren {
+ border-left: 1px solid gray;
+  width: 40%;
+text-align: right;
+}
+
+.specificationtable {
+  margin-left: 5%;
+  margin-right: 3%
+  ;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.btn-specs {
+  color: whitesmoke;
+  background-color: rgb(166, 75, 250);
+  margin-left: 5%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 320px;
+  height: 52px;
+  padding: 0 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+
+  font-size: 20px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.btn-specs:hover {
+  border-color: #ddd;
+  background: #298adf;
+  color: rgb(240, 236, 236);
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.specs-icon {
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid currentColor;
+  border-radius: 50%;
+
+  transition: transform 0.3s ease;
+}
+
+.section-btn-specs {
+  margin-top: 5px;
+background-image: linear-gradient(to bottom,white,#F0F8FF);
+min-height: 100px;
+width: 100%;
+
+}
+
+@media (max-width: 700px) {
+  .specificationtable {
+    width: 100%;
+    max-width: 95vw;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+  .specificationtable {
+  margin-left: 1%;
+  margin-right: 1%;
+  
+  padding-left: 1%;
+  padding-right: 1%;
+}
+}

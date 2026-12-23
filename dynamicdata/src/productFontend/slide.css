@@ -1,0 +1,79 @@
+.embla__dot {
+  opacity: 0.5;
+}
+
+.embla__dot--selected {
+  opacity: 1;
+  
+}
+.embla_product {
+  margin-left: 40px;
+ 
+  
+
+max-width: 45%;
+border-radius: 5px;
+
+height: 400px; 
+}
+
+.embla__slide_product {
+ 
+  flex: 0 0 100%;
+  min-width: 0;
+  height: 100%;
+}
+
+.embla__slide_product img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+   
+}
+.embla__viewport_product {
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  
+
+}
+.embla__container_product {
+  display: flex;
+  height: 100%;
+  
+}
+
+
+
+.button {
+  opacity: 0.8;
+     border: none;
+  outline: none;
+  background: transparent;
+  box-shadow: none;
+position: absolute;
+display: flex;
+width: 45%;
+top: 50%;
+border: 0px solid;
+justify-content: space-between;
+  
+}
+
+
+.embla__prev,
+.embla__next {
+
+pointer-events: auto;
+width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 20%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+background-color: aqua;
+
+}

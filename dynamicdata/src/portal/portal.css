@@ -1,0 +1,14 @@
+@media (max-width: 768px) {
+  .main-info {
+    
+max-width: 90%;
+ margin: 0 auto; 
+  
+
+  }}
+.portalparent {
+  z-index: 4;
+}
+.main-info {
+  z-index: 5;
+}

@@ -1,0 +1,15 @@
+.formPopUp {
+    z-index: 3;
+}
+.formPopUp button {
+    border-radius: 5px;
+    border-top: 5px;
+font-weight: 600px;
+}
+@media (max-width: 700px) {
+.mainformpopup {
+    width: 80vw;
+    padding: 0px;
+}
+
+}

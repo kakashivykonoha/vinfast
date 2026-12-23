@@ -1,0 +1,11 @@
+# Backend
+backend/.env
+backend/.env.
+*.env
+# Frontend
+dynamicdata/.env
+dynamicdata/.env.
+
+# Dependencies
+backend/node_modules/
+dynamicdata/node_modules/
