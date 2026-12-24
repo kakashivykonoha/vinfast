@@ -6,16 +6,11 @@ import ProgramsEC from "./PromotionallEC/ProgramsCarEC";
 import { Link, Element } from 'react-scroll';
 import InfoandCalculationbyName from './PromotionforCarbyName/PriceCarbyName'
 import PromotionProduct from "./Promotion";
-import FormPopUp from "../form/formpopup";
-import Modalform from "../portal/portalform";
 import Contact from "./calculationregistercar/map/map";
 const domain=process.env.REACT_APP_Domain
 export default function CarsbyName(){
 const [ListParent,setListParent]=useState([])
-
-
 const [Error1,setError1]=useState(null)
-
 const [loading1,setLoading1]=useState(true)
 
 const [listChildren,setListChildren]=useState([])
@@ -58,14 +53,10 @@ const newColumn=tablespec.header.map(item=>tablespec.child.filter(child=>child.i
 const uniqueNamecar=[...new Map(handleUniqueNamecars.map(item => [item.header, item])).values()]
 
 console.log(uniqueNamecar)  */
-useEffect(() => {
-    const showPopup = setTimeout(() => {
-        setIsOpen(true);
-    }, 5000);
-}, [])
+
 
 const grid=Array.from(Array(tablespec.header.length+1).keys()).map(item=>(100/(tablespec.header.length+1)).toString()+"%").join(' ')
-const local=()=>{localStorage.setItem("seeformpopup",JSON.stringify({see:true}))}
+
 return (
   
 <div>
@@ -103,11 +94,6 @@ PricebyTypeandColor={PricebyTypeandColor}
 )}</div>
 </div>}
 <div><GetPosts info={tablespec.header}/></div>
-
- <Modalform  isOpen={isOpen} onClose={() => {setIsOpen(false)
- ;local()}}>
-    <FormPopUp/>
-    </Modalform>
 
 </div>)}
  

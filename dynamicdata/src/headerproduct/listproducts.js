@@ -1,12 +1,15 @@
 
 import { useEffect, useState } from "react"
 import "./listproducts.css"
+import Modalform from "../portal/portalform";
+import FormPopUp from "../form/formpopup";
 import { FaBars } from "react-icons/fa";
 import { Outlet,Link,nav, useNavigate } from "react-router-dom";
 const domain=process.env.REACT_APP_Domain
 export const ListProducts=()=>{
 const [List,setList]=useState([])
 const [ShowMobile,setShowMobile]=useState(true)
+const [isOpen, setIsOpen] = useState(false);
 useEffect(()=>{
 //try catch để block error
  const List = async()=> {try {
@@ -23,7 +26,11 @@ catch(err){console.log(err.message)}
  
 List()
     },[])
-    
+ useEffect(() => {
+    const showPopup = setTimeout(() => {
+        setIsOpen(true);
+    }, 10000);
+}, [])   
 
 return (
 <div className="parent">
@@ -43,6 +50,8 @@ return (
 {List.map(item=><Link to={`type/${item.internal_name.toUpperCase()}`}>{item.internal_name}</Link>)}
 
 </div>}
-
+ <Modalform  isOpen={isOpen} onClose={() => {setIsOpen(false)}}>
+    <FormPopUp/>
+    </Modalform>
 </div>
 )}
